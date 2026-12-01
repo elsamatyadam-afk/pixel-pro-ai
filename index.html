@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#101322">
+<title>Pixel Pro AI</title>
+<style>
+:root{--bg:#0d1020;--panel:#181e34;--line:#ffffff1c;--muted:#aeb6ce;--text:#f7f8ff;--a:#8b7cff;--b:#35d6b0}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(circle at 80% 0,#30285c 0,transparent 34%),var(--bg);color:var(--text);font-family:Tahoma,Arial,sans-serif;line-height:1.7}
+.wrap{width:min(1050px,92%);margin:auto}.nav{display:flex;justify-content:space-between;align-items:center;padding:18px 0}.logo{font-size:23px;font-weight:900}.logo span{color:var(--b)}.nav a,.link{color:white;text-decoration:none;border:1px solid var(--line);padding:8px 13px;border-radius:12px}
+.hero{padding:46px 0 30px;display:grid;grid-template-columns:1.1fr .9fr;gap:25px;align-items:center}.tag{color:var(--b);font-weight:bold}.hero h1{font-size:clamp(34px,6vw,56px);line-height:1.2;margin:10px 0}.hero p{color:var(--muted);font-size:17px}.btn{display:inline-block;border:0;border-radius:13px;padding:12px 19px;background:linear-gradient(100deg,var(--a),#6354d5);color:white;font:inherit;font-weight:bold;text-decoration:none;cursor:pointer}.art{border:1px solid var(--line);border-radius:25px;padding:22px;background:linear-gradient(145deg,#29264c,#171d31);min-height:245px;display:grid;place-items:center}.poster{width:min(270px,100%);aspect-ratio:4/3;border-radius:18px;background:linear-gradient(135deg,#ffb15d,#f05e93 50%,#765cff);padding:17px;color:#24172f;display:flex;flex-direction:column;justify-content:space-between}.poster strong{font-size:29px;line-height:1.25}.poster span{font-size:12px;font-weight:bold}
+section{padding:25px 0}.heading{text-align:center;margin-bottom:20px}.heading h2{font-size:29px;margin:0}.heading p{color:var(--muted);margin:3px 0}.panel{background:var(--panel);border:1px solid var(--line);border-radius:21px;padding:22px}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.plan{background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:19px}.plan h3{margin:5px 0}.price{font-size:24px;color:var(--b);font-weight:900}.muted{color:var(--muted);font-size:14px}.field{margin:12px 0}label{display:block;color:var(--muted);font-size:14px;margin-bottom:5px}input,select,textarea{width:100%;background:#101629;border:1px solid var(--line);border-radius:12px;padding:12px;color:white;font:inherit}textarea{min-height:105px;resize:vertical}.notice{background:#27213e;border:1px solid #8b7cff66;padding:12px 14px;border-radius:13px;color:#e4e0ff;font-size:14px;margin:13px 0}.success{color:var(--b)}.payrow{display:flex;gap:10px;align-items:center;flex-wrap:wrap}.copy{background:#30395a;color:white;border:1px solid var(--line);border-radius:10px;padding:8px 12px;cursor:pointer}.actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:14px}.wa{background:#167d65}.small{font-size:12px;color:var(--muted)}footer{text-align:center;color:var(--muted);padding:30px 0}
+@media(max-width:700px){.hero{grid-template-columns:1fr;padding-top:25px}.grid{grid-template-columns:1fr}.art{min-height:205px}.nav{padding:13px 0}}
+</style>
+</head>
+<body>
+<header class="wrap nav"><div class="logo">PIXEL <span>PRO AI</span></div><a href="#create">جرّب التصميم</a></header>
+<main>
+<div class="wrap hero">
+<div><div class="tag">استوديو تصميم بالذكاء الاصطناعي</div><h1>حوّل فكرتك<br>لتصميم مميز</h1><p>اكتب وصف التصميم اللي في خيالك، واختار الباقة المناسبة. أول تصميم تجريبي مجاني، وبعدها تقدر تطلب تصميمات إضافية.</p><a class="btn" href="#create">ابدأ الآن</a></div>
+<div class="art"><div class="poster"><span>PIXEL PRO AI • CREATIVE STUDIO</span><strong>فكرتك<br>تستاهل<br>تصميم يلفت!</strong><span>صمّم بطريقتك</span></div></div>
+</div>
+<section class="wrap" id="plans"><div class="heading"><h2>الباقات</h2><p>أسعار تجريبية قابلة للتغيير قبل الإطلاق</p></div><div class="grid">
+<div class="plan"><div>🎁</div><h3>تجربة مجانية</h3><div class="price">0 جنيه</div><p class="muted">تصميم تجريبي واحد لكل عميل بعد تفعيل نظام الحسابات.</p></div>
+<div class="plan"><div>✨</div><h3>تصميم واحد</h3><div class="price">20 جنيه</div><p class="muted">طلب تصميم إضافي واحد.</p></div>
+<div class="plan"><div>🚀</div><h3>باقة 5 تصميمات</h3><div class="price">75 جنيه</div><p class="muted">خمسة طلبات تصميم إضافية.</p></div>
+</div></section>
+<section class="wrap" id="create"><div class="heading"><h2>صمّم فكرتك</h2><p>املأ التفاصيل لإرسال طلبك</p></div>
+<div class="panel">
+<div class="notice">تنبيه: واجهة الطلب جاهزة، لكن توليد الصور التلقائي لم يُفعّل بعد. يحتاج ربط خادم آمن بخدمة توليد صور AI ومفتاح API؛ لا تضع أي مفتاح سري داخل هذه الصفحة.</div>
+<form id="designForm">
+<div class="field"><label for="kind">نوع التصميم</label><select id="kind"><option>بوست إعلاني</option><option>شعار / لوجو</option><option>صورة منتج</option><option>خلفية أو صورة إبداعية</option></select></div>
+<div class="field"><label for="prompt">اوصف التصميم اللي عايزه</label><textarea id="prompt" required placeholder="مثال: بوست لمحل ملابس بألوان أسود وذهبي، واكتب عليه عرض نهاية الأسبوع"></textarea></div>
+<div class="field"><label for="style">الستايل</label><select id="style"><option>عصري</option><option>بسيط وهادئ</option><option>فاخر</option><option>كرتوني</option><option>واقعي</option></select></div>
+<div class="field"><label for="contact">رقم واتساب للتواصل</label><input id="contact" inputmode="tel" placeholder="اكتب رقمك (اختياري)"></div>
+<button class="btn" type="submit">إرسال طلب التصميم</button>
+</form><div id="result" class="small" aria-live="polite"></div>
+</div></section>
+<section class="wrap" id="payment"><div class="heading"><h2>الدفع للطلبات الإضافية</h2><p>التحويل لا يفعّل الخدمة تلقائيًا؛ يلزم التأكد من وصول المبلغ أولًا</p></div>
+<div class="panel"><p>رقم InstaPay المخصص لاستقبال التحويلات:</p><div class="payrow"><strong dir="ltr" id="insta">01063944729</strong><button class="copy" type="button" onclick="copyInsta()">نسخ الرقم</button></div>
+<div class="notice">بعد التحويل، تواصل مع صاحب الموقع وأرسل تفاصيل الطلب وإثبات التحويل. لا ترسل أبدًا كلمة مرور أو رمز OTP أو بيانات دخول حسابك.</div>
+<div class="actions"><a class="btn wa" id="waLink" href="#" target="_blank" rel="noopener">تواصل واتساب</a></div>
+<p class="small">يجب مراجعة التحويل يدويًا قبل تسليم أي خدمة مدفوعة. لا يوجد تكامل دفع أو تحقق آلي في هذه النسخة.</p>
+</div></section>
+</main>
+<footer>© 2026 Pixel Pro AI</footer>
+<script>
+const WHATSAPP_NUMBER = "201063624091";
+function copyInsta(){navigator.clipboard?.writeText("01063944729").then(()=>alert("تم نسخ رقم InstaPay")).catch(()=>alert("رقم InstaPay: 01063944729"));}
+document.getElementById("waLink").href="https://wa.me/"+WHATSAPP_NUMBER+"?text="+encodeURIComponent("مرحبًا، أريد الاستفسار عن طلب تصميم على Pixel Pro AI.");
+document.getElementById("designForm").addEventListener("submit",e=>{
+ e.preventDefault();
+ const kind=document.getElementById("kind").value, prompt=document.getElementById("prompt").value.trim(), style=document.getElementById("style").value, contact=document.getElementById("contact").value.trim();
+ const msg=`طلب تصميم جديد من Pixel Pro AI\nالنوع: ${kind}\nالوصف: ${prompt}\nالستايل: ${style}\nرقم العميل: ${contact||"لم يذكر"}`;
+ document.getElementById("result").innerHTML='<p class="success">تم تجهيز طلبك. سيتم فتح واتساب لإرساله ومراجعته.</p>';
+ window.open("https://wa.me/"+WHATSAPP_NUMBER+"?text="+encodeURIComponent(msg),"_blank","noopener");
+});
+</script>
+</body></html>
